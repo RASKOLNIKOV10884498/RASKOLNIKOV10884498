@@ -1,18 +1,22 @@
 ![Anthony Nartey — Analytics Engineering](assets/skyline.png)
 
-I build pipelines and test the numbers behind the charts. My favourite question is **“What happens if we run it twice?”**
+# Anthony Nartey · Analytics Engineer
+
+I build data pipelines and test the numbers behind business decisions. My favourite question is **“What happens if we run it twice?”**
+
+[Email me](mailto:anthonynartey481@icloud.com) · [Explore the dashboards](#more-dashboards)
 
 ## Selected work
 
 ### [CityPulse](https://github.com/RASKOLNIKOV10884498/CityPulse) · [Live dashboard ↗](https://raskolnikov10884498.github.io/CityPulse/)
 
-**When do New Yorkers hail a cab?** I processed 11.2 million taxi records and verified that replaying the quarter added zero rows.
+**Can a taxi pipeline safely replay a quarter of trips?** I processed 11,198,026 records, traced 56,684 quarantined rows and 25 out-of-quarter trips, and reconciled the dashboard to **11,141,317 pickups**. Replaying the quarter added zero rows.
 
-Airflow · Databricks · dbt
+Airflow · Databricks · dbt · Python
 
 ### [ProductPulse](https://github.com/RASKOLNIKOV10884498/ProductPulse) · [Live dashboard ↗](https://raskolnikov10884498.github.io/ProductPulse/)
 
-**What drives online retail performance?** I modelled sales and customer activity in BigQuery and built an interactive dashboard for department teams.
+**Which products deserve a closer look at returns?** I joined orders, items and browsing events from TheLook’s simulated store. In 2025, **28.3%** of items with a completed or returned status were returns. The dashboard lets teams investigate by category and product.
 
 BigQuery · SQL · dbt · ECharts
 
@@ -22,13 +26,13 @@ BigQuery · SQL · dbt · ECharts
 
 Python · PostgreSQL · Double-entry accounting
 
-## More projects
+## More dashboards
 
-| Project | What I explored |
-| --- | --- |
-| [Device financing](https://github.com/RASKOLNIKOV10884498/device-financing-portfolio-analytics) · [Dashboard ↗](https://raskolnikov10884498.github.io/device-financing-portfolio-analytics/dashboard/) | Repayments, portfolio risk and cash flows |
-| [Urban mobility](https://github.com/RASKOLNIKOV10884498/urban-mobility-analytics) | Weather, trip patterns and statistical analysis |
-| [Home Credit](https://github.com/RASKOLNIKOV10884498/home-credit-analytics) | Credit risk analysis in PostgreSQL |
+| Project | Finding | Explore |
+| --- | --- | --- |
+| [Device financing](https://github.com/RASKOLNIKOV10884498/device-financing-portfolio-analytics) | In the synthetic portfolio, **22 of 75** overdue orders account for **50.99%** of scheduled overdue value. | [Simulate review capacity](https://raskolnikov10884498.github.io/device-financing-portfolio-analytics/dashboard/) |
+| [Urban Mobility](https://github.com/RASKOLNIKOV10884498/urban-mobility-analytics) | Four weather variables explained **9.6%** of the variation in daily NYC green taxi trips in 2021. | [Explore the map](https://raskolnikov10884498.github.io/urban-mobility-analytics/) |
+| [Home Credit](https://github.com/RASKOLNIKOV10884498/home-credit-analytics) | At a 10% review ceiling, the model flagged **6,600 of 19,860** historical repayment difficulties in out-of-fold validation. | [Test the business case](https://raskolnikov10884498.github.io/home-credit-analytics/) |
 
 ## Tools I use
 
@@ -40,16 +44,6 @@ Python · PostgreSQL · Double-entry accounting
 ![Airflow](https://img.shields.io/badge/Airflow-14243b?style=flat-square&logo=apacheairflow&logoColor=74e6d0)
 ![Docker](https://img.shields.io/badge/Docker-14243b?style=flat-square&logo=docker&logoColor=74e6d0)
 
-## GitHub activity
-
-<!-- activity -->
-**12** original public repositories · **24** contributions across **9** active days
-
-![GitHub contribution activity](assets/activity.svg)
-
-_GitHub calendar · 2026-06-28 to 2026-12-20 · brighter cells indicate more contributions._
-<!-- end activity -->
-
 ## Get in touch
 
-Have a question about a pipeline or a suggestion for a metric? [Open a CityPulse issue](https://github.com/RASKOLNIKOV10884498/CityPulse/issues/new) or [send feedback on ProductPulse](https://github.com/RASKOLNIKOV10884498/ProductPulse/issues/new). These threads are public.
+For analytics engineering opportunities or questions about my work, [email me](mailto:anthonynartey481@icloud.com).
