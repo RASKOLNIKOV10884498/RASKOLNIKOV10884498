@@ -33,6 +33,7 @@ Python · PostgreSQL · Double-entry accounting
 | [Device financing](https://github.com/RASKOLNIKOV10884498/device-financing-portfolio-analytics) | In the synthetic portfolio, **22 of 75** overdue orders account for **50.99%** of scheduled overdue value. | [Simulate review capacity](https://raskolnikov10884498.github.io/device-financing-portfolio-analytics/dashboard/) |
 | [Urban Mobility](https://github.com/RASKOLNIKOV10884498/urban-mobility-analytics) | Four weather variables explained **9.6%** of the variation in daily NYC green taxi trips in 2021. | [Explore the map](https://raskolnikov10884498.github.io/urban-mobility-analytics/) |
 | [Home Credit](https://github.com/RASKOLNIKOV10884498/home-credit-analytics) | At a 10% review ceiling, the model flagged **6,600 of 19,860** historical repayment difficulties in out-of-fold validation. | [Test the business case](https://raskolnikov10884498.github.io/home-credit-analytics/) |
+| [Vision Bank](https://github.com/RASKOLNIKOV10884498/vision-bank-dashboard) | Of **15 fictional loans** above 50% debt-to-income, **7** also carry the High Risk label. | [Compare regions and thresholds](https://raskolnikov10884498.github.io/vision-bank-dashboard/) |
 
 ## Tools I use
 
