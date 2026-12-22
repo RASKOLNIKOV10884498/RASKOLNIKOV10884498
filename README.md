@@ -1,24 +1,28 @@
-![Anthony Nartey — Analytics Engineering](assets/skyline.png)
-
-# Anthony Nartey · Analytics Engineer
+![Anthony Nartey — Analytics Engineering · Data pipelines, models and dashboards](assets/skyline.png)
 
 I build data pipelines and test the numbers behind business decisions. My favourite question is **“What happens if we run it twice?”**
 
-[Email me](mailto:anthonynartey481@icloud.com) · [Explore the dashboards](#more-dashboards)
+[Email me](mailto:anthonynartey481@icloud.com) · [Featured projects](#featured-projects) · [More dashboards](#more-dashboards) · [Tools I use](#tools-i-use)
 
-## Selected work
+## Featured projects
 
-### [CityPulse](https://github.com/RASKOLNIKOV10884498/CityPulse) · [Live dashboard ↗](https://raskolnikov10884498.github.io/CityPulse/)
+### [CityPulse](https://github.com/RASKOLNIKOV10884498/CityPulse) · NYC taxi demand
 
-**Can a taxi pipeline safely replay a quarter of trips?** I processed 11,198,026 records, traced 56,684 quarantined rows and 25 out-of-quarter trips, and reconciled the dashboard to **11,141,317 pickups**. Replaying the quarter added zero rows.
+**Can I replay a quarter of trips without counting a pickup twice?** I reconciled 11,198,026 source rows to **11,141,317 pickups** after accounting for quarantined records and trips outside the quarter. Replaying the quarter added **zero rows** and left the Delta table version unchanged.
 
-Airflow · Databricks · dbt · Python
+[Explore pickup patterns ↗](https://raskolnikov10884498.github.io/CityPulse/) · [Replay experiment](https://github.com/RASKOLNIKOV10884498/CityPulse/blob/main/GUIDE.md#experiments-on-real-data) · [Airflow DAGs](https://github.com/RASKOLNIKOV10884498/CityPulse/tree/main/dags)
 
-### [ProductPulse](https://github.com/RASKOLNIKOV10884498/ProductPulse) · [Live dashboard ↗](https://raskolnikov10884498.github.io/ProductPulse/)
+### [Home Credit](https://github.com/RASKOLNIKOV10884498/home-credit-analytics) · Credit risk and review capacity
 
-**Which products deserve a closer look at returns?** I joined orders, items and browsing events from TheLook’s simulated store. In 2025, **28.3%** of items with a completed or returned status were returns. The dashboard lets teams investigate by category and product.
+**What can a team catch if it reviews one application in ten?** I tested a credit risk model using five-fold validation. The review queue captured **6,600 of 19,860** historical cases of repayment difficulty **(33.2%)**. It also included 17,994 applications without recorded difficulty, a workload the team would need to plan for.
 
-BigQuery · SQL · dbt · ECharts
+[Adjust review capacity ↗](https://raskolnikov10884498.github.io/home-credit-analytics/) · [Model validation](https://github.com/RASKOLNIKOV10884498/home-credit-analytics/blob/main/modelling/README.md) · [Engineering guide](https://github.com/RASKOLNIKOV10884498/home-credit-analytics/blob/main/ENGINEERING.md)
+
+### [ProductPulse](https://github.com/RASKOLNIKOV10884498/ProductPulse) · E-commerce returns
+
+**Which category should the returns team investigate first?** I’d start with **Tops & Tees**. In TheLook’s simulated 2025 data, the category had **267 returns** and a **31.9%** return share, compared with **28.3%** across the store. I modelled orders, items and browsing events separately in dbt to keep the counts consistent.
+
+[Compare product categories ↗](https://raskolnikov10884498.github.io/ProductPulse/) · [dbt models](https://github.com/RASKOLNIKOV10884498/ProductPulse/tree/main/dbt_productpulse/models) · [Metric definitions](https://github.com/RASKOLNIKOV10884498/ProductPulse/blob/main/GUIDE.md#data-and-metric-definitions)
 
 ### [LedgerGuard](https://github.com/RASKOLNIKOV10884498/ledgerguard)
 
@@ -28,24 +32,17 @@ Python · PostgreSQL · Double-entry accounting
 
 ## More dashboards
 
-| Project | Finding | Explore |
-| --- | --- | --- |
-| [Device financing](https://github.com/RASKOLNIKOV10884498/device-financing-portfolio-analytics) | In the synthetic portfolio, **22 of 75** overdue orders account for **50.99%** of scheduled overdue value. | [Simulate review capacity](https://raskolnikov10884498.github.io/device-financing-portfolio-analytics/dashboard/) |
-| [Urban Mobility](https://github.com/RASKOLNIKOV10884498/urban-mobility-analytics) | Four weather variables explained **9.6%** of the variation in daily NYC green taxi trips in 2021. | [Explore the map](https://raskolnikov10884498.github.io/urban-mobility-analytics/) |
-| [Home Credit](https://github.com/RASKOLNIKOV10884498/home-credit-analytics) | At a 10% review ceiling, the model flagged **6,600 of 19,860** historical repayment difficulties in out-of-fold validation. | [Test the business case](https://raskolnikov10884498.github.io/home-credit-analytics/) |
-| [Vision Bank](https://github.com/RASKOLNIKOV10884498/vision-bank-dashboard) | Of **15 fictional loans** above 50% debt-to-income, **7** also carry the High Risk label. | [Compare regions and thresholds](https://raskolnikov10884498.github.io/vision-bank-dashboard/) |
-| [Freight operations](https://github.com/RASKOLNIKOV10884498/logistics-dashboard) | In a sample of **2,000 shipments**, DHL had the highest delayed share at **13.88%**, compared with **9.95%** across all carriers. | [Compare carriers and routes](https://raskolnikov10884498.github.io/logistics-dashboard/) |
+| Project and source | Explore the findings |
+| --- | --- |
+| [Device Financing](https://github.com/RASKOLNIKOV10884498/device-financing-portfolio-analytics) | [Simulate a collections review ↗](https://raskolnikov10884498.github.io/device-financing-portfolio-analytics/dashboard/) · In the synthetic portfolio, **22 of 75** overdue orders account for **50.99%** of scheduled overdue value. |
+| [Urban Mobility](https://github.com/RASKOLNIKOV10884498/urban-mobility-analytics) | [Explore NYC pickup areas ↗](https://raskolnikov10884498.github.io/urban-mobility-analytics/) · Four weather variables explained **9.6%** of daily variation in green taxi trips in 2021. |
+| [Vision Bank](https://github.com/RASKOLNIKOV10884498/vision-bank-dashboard) | [Adjust the debt-to-income threshold ↗](https://raskolnikov10884498.github.io/vision-bank-dashboard/) · Of **15 fictional loans** above 50% debt-to-income, **7** also carry the High Risk label. |
+| [Freight Operations](https://github.com/RASKOLNIKOV10884498/logistics-dashboard) | [Compare carriers and routes ↗](https://raskolnikov10884498.github.io/logistics-dashboard/) · In a sample of **2,000 shipments**, DHL had the highest delayed share at **13.88%** against **9.95%** across all carriers. |
 
 ## Tools I use
 
-![Python](https://img.shields.io/badge/Python-14243b?style=flat-square&logo=python&logoColor=74e6d0)
-![SQL](https://img.shields.io/badge/SQL-14243b?style=flat-square&logo=postgresql&logoColor=74e6d0)
-![dbt](https://img.shields.io/badge/dbt-14243b?style=flat-square&logo=dbt&logoColor=ffad83)
-![Databricks](https://img.shields.io/badge/Databricks-14243b?style=flat-square&logo=databricks&logoColor=ffad83)
-![BigQuery](https://img.shields.io/badge/BigQuery-14243b?style=flat-square&logo=googlebigquery&logoColor=74e6d0)
-![Airflow](https://img.shields.io/badge/Airflow-14243b?style=flat-square&logo=apacheairflow&logoColor=74e6d0)
-![Docker](https://img.shields.io/badge/Docker-14243b?style=flat-square&logo=docker&logoColor=74e6d0)
+- **Pipelines and storage** · Python, Airflow, Databricks, BigQuery, PostgreSQL
+- **Modelling and validation** · SQL, dbt, DuckDB, scikit-learn, GitHub Actions
+- **Reporting** · Power BI, Streamlit, ECharts
 
-## Get in touch
-
-For analytics engineering opportunities or questions about my work, [email me](mailto:anthonynartey481@icloud.com).
+For analytics engineering opportunities or questions about a project, [email me](mailto:anthonynartey481@icloud.com).
