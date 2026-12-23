@@ -6,13 +6,13 @@ I build data pipelines and test the numbers behind business decisions. My favour
 
 ## Featured projects
 
-### [Hailshift](https://github.com/RASKOLNIKOV10884498/CityPulse) · New York yellow taxi shift planning
+### [Hailshift](https://github.com/RASKOLNIKOV10884498/Hailshift) · New York yellow taxi shift planning
 
 **Would one shift schedule work across New York?** Across **11,141,317 yellow taxi pickups** in the first quarter of 2025, the busiest hour began at **4 pm in Queens** and **6 pm in Manhattan**. In March alone, 7 pm edged ahead of 4 pm in Queens by just 47 pickups across 31 days. I built Hailshift so operators can compare those patterns and test how many taxis different shifts might require.
 
 I used Airflow, Databricks and dbt to process the trip records. Replaying all three monthly files added **zero rows** and left the Delta table version unchanged.
 
-[Open Hailshift ↗](https://raskolnikov10884498.github.io/CityPulse/) · [Explore the map](https://raskolnikov10884498.github.io/CityPulse/#map) · [Test a fleet scenario](https://raskolnikov10884498.github.io/CityPulse/#lab) · [Replay experiment](https://github.com/RASKOLNIKOV10884498/CityPulse/blob/main/GUIDE.md#experiments-on-real-data) · [Airflow DAGs](https://github.com/RASKOLNIKOV10884498/CityPulse/tree/main/dags)
+[Open Hailshift ↗](https://raskolnikov10884498.github.io/Hailshift/) · [Explore the map](https://raskolnikov10884498.github.io/Hailshift/#map) · [Test a fleet scenario](https://raskolnikov10884498.github.io/Hailshift/#lab) · [Replay experiment](https://github.com/RASKOLNIKOV10884498/Hailshift/blob/main/GUIDE.md#experiments-on-real-data) · [Airflow DAGs](https://github.com/RASKOLNIKOV10884498/Hailshift/tree/main/dags)
 
 ### [Home Credit](https://github.com/RASKOLNIKOV10884498/home-credit-analytics) · Credit risk and review capacity
 
